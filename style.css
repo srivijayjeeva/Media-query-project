@@ -1,0 +1,128 @@
+@media screen and (max-width: 1024px){
+    .container{
+    width: 1024px;
+    border: 1px solid black;
+    }
+
+body{
+    background-color: aliceblue
+}
+*{
+    margin:0px;
+    box-sizing: border-box;
+}
+
+.top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.nav{
+    word-spacing: 20px;
+    padding-right: 60px;
+
+}
+.main{
+    text-align: center;
+    color:white;
+    background-image:url(WhatsApp\ Image\ 2026-03-07\ at\ 12.07.14\ PM.jpeg);
+    background-size: cover;
+    padding: 20px;  
+    h2{
+        font-size: 20px;
+        font-weight: 5px;
+    }
+}
+.btn{
+    padding:5px;
+    border-radius: 20px;
+    width : 135px;
+    padding: 10px;
+    border: 1px rgb(255, 255, 255);
+}
+.aside{
+    display: flex;
+    margin: 10px 0px;
+}  
+.left{
+    text-align: center;
+    margin-right: 5px;
+    width: 50%;
+    padding: 20px;
+    color: white;
+    background-color: #d2b48ce3;
+    
+}
+.right{
+    text-align: center;
+    width: 50%;
+    margin-left: 5px;
+    padding: 20px;
+    background-color: #000000e3;
+    color: white;
+}
+
+.bottom{
+    img{
+        width: 250px;
+        
+    }margin
+}
+footer{
+
+    background-color: aliceblue;
+    padding: 20px 0px 40px 20px;
+}
+
+@media screen and (max-width: 768px){
+
+    .container{
+        width: 768px;
+        border: 1px solid black;
+        text-align: center;
+    }
+    .top{
+        display: inline-block;
+    }
+    .bottom{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        img{
+            width:100%;
+
+        }
+        
+    }
+    footer{
+        padding: 20px 20px 40px 20px;
+    }
+}
+@media screen and (max-width: 425px){
+
+    .container{
+        width: 425px;
+        border: 1px solid black;
+    }
+    .nav{
+        display: inline-grid;
+        line-height: 2;
+
+    }
+    .aside{
+        display: grid;
+        margin-top: 0px;
+    }
+    .left{
+        width: 100%;
+
+    }
+    .right{
+        width:100%;
+        margin-left: 0px;
+    }
+    .bottom{
+        display:inline-block;
+    }
+
+}
